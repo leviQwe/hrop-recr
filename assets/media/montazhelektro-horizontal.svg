@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="205 99 470 278">
+  <g fill="none" stroke="#f1bc09" stroke-width="18" stroke-linecap="round">
+    <path d="m325 154-11-36m61 36 7-35m32 61 28-27m-160 26-26-26m6 67-38-9m35 52-32 13m61 26-21 30m73-13-7 40"/>
+  </g>
+  <path fill="#f1bc09" d="m366 309 21-12 17-16 21 23-5 6-22 17-16 5-5-3Zm22 26 18-9 18-15-9 15-12 7-12 5Z"/>
+  <circle cx="347" cy="238" r="63" fill="none" stroke="#0b0b0b" stroke-width="19"/>
+  <path d="M313 267v-59h10l24 37 24-37h10v59h-10v-42l-24 35-24-35v42Z" fill="#0b0b0b"/>
+  <g fill="#0b0b0b" font-family="Arial, sans-serif" font-weight="700">
+    <text x="431" y="264" font-size="82" letter-spacing="1">НТАЖ</text>
+    <text x="432" y="308" font-size="39" letter-spacing="4.8">ЭЛЕКТРО</text>
+  </g>
+</svg>

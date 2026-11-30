@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <meta name="description" content="HROP Recruiting и Ольга Павлова: подбор менеджеров по продажам, руководителей отделов продаж и коммерческих директоров по всей России.">
   <title>HROP Recruiting | Подбор персонала по всей России</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23285fe7'/%3E%3Cpath d='M9 7v18m14-18v18M9 16h14' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
@@ -66,15 +67,15 @@
       </div>
 
       <div id="brief" class="brief">
-        <form class="brief-form" id="brief-form" aria-label="Детали подбора" hidden>
+        <form class="brief-form" id="brief-form" aria-label="Детали подбора" aria-describedby="brief-note" hidden>
           <div class="field">
             <label for="role">Кого ищете</label>
             <select id="role" name="role" required>
               <option value="" selected disabled>Выберите должность</option>
               <option>Менеджеры по продажам</option>
               <option>Руководители отделов продаж</option>
-              <option>Коммерческие директора</option>
-              <option>Линейный персонал и бэк-офис</option>
+              <option>Топы и руководители подразделений</option>
+              <option>Линейный персонал</option>
               <option>Другая должность</option>
             </select>
           </div>
@@ -92,7 +93,8 @@
               <option>Как можно скорее</option><option>В течение месяца</option><option>Срок обсуждается</option>
             </select>
           </div>
-          <button class="button button-primary brief-submit" type="submit">Обсудить в Telegram</button>
+          <button class="button button-primary brief-submit" type="submit">Открыть черновик в Telegram</button>
+          <p class="brief-note" id="brief-note">Сайт не отправляет заявку. В Telegram откроется черновик с должностью, количеством сотрудников и сроком. <a href="privacy.html">Обработка персональных данных</a></p>
         </form>
         <div class="brief-fallback" id="brief-fallback"><p>Расскажите Ольге, кого вы ищете.</p><a class="button button-primary" href="https://t.me/olga_p_hr">Обсудить подбор в Telegram</a></div>
       </div>
@@ -162,7 +164,8 @@
       <p id="logo-hint" class="sr-only">Листайте свайпом или клавишами со стрелками. Касание ленты или пробел ставят автопрокрутку на паузу и возобновляют её.</p>
       <ul id="logo-rail" class="logo-rail" tabindex="0" aria-label="Логотипы клиентов HROP" aria-describedby="logo-hint">
         <li><img src="assets/media/zagatovkin.webp" width="310" height="82" alt="Завод Загатовкин" loading="lazy" decoding="async"></li>
-        <li><img src="assets/media/montazhelektro.webp" width="92" height="92" alt="МонтажЭлектро" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/montazhelektro-horizontal.svg" width="470" height="278" alt="Монтаж Электро" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/gold-home.jpg" width="190" height="190" alt="Гоулд-Хоум" loading="lazy" decoding="async"></li>
         <li><img src="assets/media/inerta.webp" width="310" height="33" alt="ИНЭРТА" loading="lazy" decoding="async"></li>
         <li><img src="assets/media/lunamooncosmo.webp" width="310" height="79" alt="LUNAMOONCOSMO" loading="lazy" decoding="async"></li>
         <li><img src="assets/media/relocate-group.webp" width="310" height="81" alt="Relocate Group" loading="lazy" decoding="async"></li>
@@ -218,8 +221,20 @@
           <ul><li>Уточним задачи и требования к кандидату.</li><li>Сверим ожидания с рынком труда.</li><li>Предложим стратегию подбора под вашу вакансию.</li></ul>
         </div>
         <div class="contact-card">
-          <div><h3>Ольга Павлова</h3><p>Руководитель, HR-эксперт</p><a class="contact-phone" href="tel:+79683834622">+7 (968) 383-46-22</a><a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a><p class="telegram-handle">@olga_p_hr</p></div>
+          <div class="contact-details">
+            <h3>Ольга Павлова</h3>
+            <p>Руководитель, HR-эксперт</p>
+            <a class="contact-phone" href="tel:+79683834622">+7 (968) 383-46-22</a>
+            <a class="contact-email" href="mailto:hrhrolgamoscow@gmail.com">hrhrolgamoscow@gmail.com</a>
+          </div>
           <a class="qr-link" href="https://t.me/HROP_Recruiting"><img src="assets/media/telegram-qr.svg" width="148" height="148" alt="" loading="lazy" decoding="async">Канал в Telegram</a>
+          <div class="contact-actions">
+            <div>
+              <a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a>
+              <p class="telegram-handle">@olga_p_hr</p>
+            </div>
+            <a class="button button-outline" href="https://web.max.ru/209156812">Написать в MAX</a>
+          </div>
         </div>
       </div>
     </section>
@@ -228,16 +243,19 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="wordmark" href="#top" aria-label="HROP Recruiting, на главную">HROP<span>RECRUITING</span></a>
-      <p><strong>ИП Павлова Ольга Олеговна</strong><br>ИНН: 212100847639</p>
+      <p><strong>ИП Павлова Ольга Олеговна</strong><br>ИНН: 212100847639<br>ОГРНИП: 322213000001177</p>
       <a class="to-top" href="#top">Наверх ↑</a>
     </div>
+    <nav class="container footer-legal" aria-label="Правовая информация">
+      <a href="privacy.html">Политика обработки персональных данных</a>
+    </nav>
   </footer>
 
   <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="dialog-title">
     <form method="dialog" class="dialog-close"><button class="icon-button" type="submit" aria-label="Закрыть окно" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></form>
     <h2 id="dialog-title">Обсудить подбор</h2>
     <p>Расскажите Ольге, кого ищете. Консультация бесплатная.</p>
-    <div class="dialog-actions"><a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a><a class="button button-outline" href="#brief" data-dialog-brief>Заполнить детали подбора</a></div>
+    <div class="dialog-actions"><a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a><a class="button button-outline" href="https://web.max.ru/209156812">Написать в MAX</a><a class="button button-outline" href="#brief" data-dialog-brief>Заполнить детали подбора</a></div>
     <a class="contact-phone" href="tel:+79683834622">+7 (968) 383-46-22</a>
   </dialog>
 </body>
