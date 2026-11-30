@@ -114,7 +114,7 @@ button, select { font: inherit; }
 .field select:invalid { color: #535966; }
 .field select option { color: var(--ink); }
 .field select:hover { border-color: #8baaff; }
-.brief-submit { min-height: 49px; }
+.brief-submit { min-height: 49px; padding: 6px 8px; }
 .brief-note { grid-column: 1 / -1; margin-top: -10px; color: #e9efff; font-size: 13px; }
 .brief-note a, .contact-email, .footer-legal a, .legal-copy a, .legal-home { text-decoration: underline; text-underline-offset: 3px; }
 .brief-fallback { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -202,15 +202,16 @@ h3 { font-size: clamp(20px, 2.02vw, 30px); font-weight: 610; line-height: 1.2; l
 .contact-layout { display: grid; grid-template-columns: 1fr 1.05fr; gap: 28px; align-items: center; }
 .contact-intro h2 { text-wrap: pretty; }
 .contact-intro p { margin-block: 19px 10px; }
-.contact-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 20px; align-items: start; padding: clamp(22px, 3.15vw, 45px); border-radius: var(--radius); background: #fff; color: var(--ink); }
+.contact-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "details qr" "email qr" "actions actions"; column-gap: 20px; align-items: start; padding: clamp(22px, 3.15vw, 45px); border-radius: var(--radius); background: #fff; color: var(--ink); }
+.contact-details { grid-area: details; }
 .contact-card h3 { font-size: clamp(21px, 2.05vw, 29px); }
 .contact-card p { color: var(--muted); }
 .contact-phone { display: flex; align-items: center; width: fit-content; min-height: 44px; font-weight: 550; }
 .contact-phone:hover, .contact-phone:active { text-decoration: underline; text-underline-offset: 4px; }
-.contact-email { display: inline-block; max-width: 100%; padding-block: 10px; color: var(--action-hover); font-size: 14px; overflow-wrap: anywhere; }
-.contact-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: start; gap: 8px; }
-.telegram-handle { margin-top: 6px; font-size: 13px; }
-.qr-link { display: grid; justify-items: center; gap: 5px; text-align: center; color: var(--action-hover); font-size: 13px; }
+.contact-email { grid-area: email; justify-self: start; display: inline-flex; align-items: center; min-height: 44px; color: var(--action-hover); font-size: 14px; white-space: nowrap; }
+.contact-actions { grid-area: actions; display: grid; grid-template-columns: minmax(0, 185px) minmax(0, 155px); gap: 8px; margin-top: 12px; }
+.contact-actions .button { padding-inline: 8px; }
+.qr-link { grid-area: qr; display: grid; justify-items: center; gap: 5px; text-align: center; color: var(--action-hover); font-size: 13px; }
 .qr-link img { width: 118px; height: auto; border-radius: 8px; }
 .qr-link:hover, .qr-link:active { text-decoration: underline; text-underline-offset: 3px; }
 .site-footer { padding: 24px 0; }
@@ -306,11 +307,18 @@ h3 { font-size: clamp(20px, 2.02vw, 30px); font-weight: 610; line-height: 1.2; l
   .contact-layout { gap: 22px; }
   .footer-inner { flex-wrap: wrap; }
 }
+@media (max-width: 440px), (min-width: 726px) and (max-width: 860px) {
+  .contact-card { column-gap: 16px; }
+  .qr-link { max-width: 92px; }
+}
+@media (max-width: 370px), (min-width: 726px) and (max-width: 860px) {
+  .contact-card { grid-template-areas: "details qr" "email email" "actions actions"; }
+}
 @media (max-width: 405px) {
   .brief-form { grid-template-columns: 1fr; gap: 9px; }
   .field label { margin-bottom: 3px; }
   .logo-rail li { flex-basis: 43%; }
-  .contact-card { gap: 12px; padding: 17px; }
+  .contact-card { column-gap: 12px; padding: 17px; }
   .qr-link img { width: 72px; }
   .qr-link { max-width: 75px; }
   .footer-inner p { font-size: 12px; }
