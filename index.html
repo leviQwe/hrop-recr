@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HROP Recruiting и Ольга Павлова: подбор менеджеров по продажам, руководителей отделов продаж и коммерческих директоров по всей России.">
+  <title>HROP Recruiting | Подбор персонала по всей России</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23285fe7'/%3E%3Cpath d='M9 7v18m14-18v18M9 16h14' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-plane" viewBox="0 0 24 24"><path d="m21 4-4 16-5.5-4.5-3 3-.5-5L21 4ZM8 13.5 3 11l18-7"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="icon-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main-content">К содержимому</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="HROP Recruiting, на главную">HROP<span>RECRUITING</span></a>
+      <a class="phone mobile-phone" href="tel:+79683834622">+7 (968) 383-46-22</a>
+      <button type="button" class="icon-button menu-button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg></button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#top">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#method">Как работаем</a>
+        <a href="#about">Об агентстве</a>
+        <a href="#contacts">Контакты</a>
+        <a class="button button-outline mobile-request" href="#brief" data-contact-open>Оставить заявку</a>
+      </nav>
+      <div class="header-contact">
+        <a class="phone" href="tel:+79683834622">+7 (968) 383-46-22</a>
+        <a class="header-telegram icon-button" href="https://t.me/olga_p_hr" aria-label="Написать Ольге в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-plane"/></svg></a>
+        <a class="button button-outline header-request" href="#brief" data-contact-open>Оставить заявку</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero-intro">
+        <div class="hero-main">
+          <h1 id="hero-title">Кадровое агентство HROP Recruiting</h1>
+          <p class="sr-only">Берём на себя подбор менеджеров по продажам, руководителей отделов продаж, коммерческих директоров и линейного персонала.</p>
+          <div class="hero-type" aria-hidden="true">
+            <div>Берём на себя</div>
+            <div class="type-box">
+              <span class="type-line"><span id="typed">подбор менеджеров
+по продажам</span><span class="type-caret"></span></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-pill">
+            <div class="proof-avatar"><img src="assets/media/olga-pavlova.webp" width="900" height="1145" alt="" decoding="async"></div>
+            <p><strong>5 000+</strong><span>закрытых вакансий</span></p>
+          </div>
+          <p class="hero-lead">Подбираем сотрудников в отделы продаж и руководителей по всей России.<br>Первые кандидаты через <strong>3–10 дней.</strong></p>
+        </div>
+      </div>
+
+      <div id="brief" class="brief">
+        <form class="brief-form" id="brief-form" aria-label="Детали подбора" hidden>
+          <div class="field">
+            <label for="role">Кого ищете</label>
+            <select id="role" name="role" required>
+              <option value="" selected disabled>Выберите должность</option>
+              <option>Менеджеры по продажам</option>
+              <option>Руководители отделов продаж</option>
+              <option>Коммерческие директора</option>
+              <option>Линейный персонал и бэк-офис</option>
+              <option>Другая должность</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="amount">Сколько сотрудников</label>
+            <select id="amount" name="amount" required>
+              <option value="" selected disabled>Выберите количество</option>
+              <option>1 сотрудник</option><option>2–5 сотрудников</option><option>6 и более сотрудников</option><option>Пока не знаем</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="deadline">Когда нужен выход</label>
+            <select id="deadline" name="deadline" required>
+              <option value="" selected disabled>Выберите срок</option>
+              <option>Как можно скорее</option><option>В течение месяца</option><option>Срок обсуждается</option>
+            </select>
+          </div>
+          <button class="button button-primary brief-submit" type="submit">Обсудить в Telegram</button>
+        </form>
+        <div class="brief-fallback" id="brief-fallback"><p>Расскажите Ольге, кого вы ищете.</p><a class="button button-primary" href="https://t.me/olga_p_hr">Обсудить подбор в Telegram</a></div>
+      </div>
+
+      <figure class="hero-banner">
+        <figcaption class="banner-copy">
+          <p class="banner-quote">Находим не просто сотрудников.<br>Усиливаем бизнес через людей.</p>
+          <p class="banner-credit"><strong>Ольга Павлова</strong><span>Руководитель, HR-эксперт</span></p>
+        </figcaption>
+        <img class="banner-portrait" src="assets/media/olga-pavlova.webp" width="900" height="1145" alt="Ольга Павлова, руководитель HROP Recruiting" fetchpriority="high" decoding="async">
+      </figure>
+    </section>
+
+    <section class="container section" id="services" aria-labelledby="services-title">
+      <div class="section-head"><h2 id="services-title">Кого мы подбираем</h2><p>Учитываем цикл сделки и систему мотивации вашей команды.</p></div>
+      <div class="service-grid">
+        <article class="service service-featured">
+          <h3>Менеджеры<br class="desktop-break"> по продажам</h3>
+          <p>Переговоры, сделки и выполнение плана.</p>
+          <a class="button button-white" href="#brief" data-role="Менеджеры по продажам">Обсудить вакансию</a>
+        </article>
+        <div class="service-stack">
+          <article class="service"><h3>Руководители отделов продаж</h3><p>Управление командой и построение системы продаж.</p></article>
+          <article class="service"><h3>Коммерческие директора</h3><p>Стратегия, выручка и развитие направлений.</p></article>
+          <article class="service service-lilac"><h3>Линейный персонал и бэк-офис</h3><p>Подбор с учётом задач вашей команды.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section" id="cases" aria-labelledby="cases-title">
+      <div class="container">
+        <div class="section-head"><h2 id="cases-title">Результаты подбора в цифрах</h2><p>Менеджер по продажам, команда для визового агентства и штат для производства.</p></div>
+        <div class="case-carousel" aria-label="Кейсы HROP">
+          <div class="case-deck" id="case-deck">
+            <article class="case-slide" id="case-gold">
+              <div class="case-metric case-blue"><p>Gold-Home</p><div><strong>10 млн ₽</strong><span>сумма одной сделки</span></div></div>
+              <div class="case-info"><p class="case-client">Gold-Home</p><h3>Менеджер по продажам</h3><p>Закрыли вакансию за 14 дней. Одной сделкой менеджер окупил стоимость подбора.</p></div>
+            </article>
+            <article class="case-slide" id="case-relocation">
+              <div class="case-metric case-lilac"><p>Relocation Service</p><div><strong>20 дней</strong><span>на подбор команды</span></div></div>
+              <div class="case-info"><p class="case-client">Relocation Service</p><h3>5+ менеджеров по продажам</h3><p>Наняли менеджеров для визового агентства. Затраты на подбор окупились ещё во время стажировки.</p></div>
+            </article>
+            <article class="case-slide" id="case-ir">
+              <div class="case-metric case-ink"><p>IR Group · Казань</p><div><strong>−98%</strong><span>текучесть кадров</span></div></div>
+              <div class="case-info"><p class="case-client">IR Group · Казань</p><h3>Линейный штат и руководитель склада</h3><p>Укомплектовали штат производителя жидкого стекла. Сотрудничали 2,5 года.</p></div>
+            </article>
+          </div>
+          <div class="case-controls" hidden>
+            <button class="icon-button" type="button" data-case-step="-1" aria-label="Предыдущий кейс" aria-controls="case-deck"><svg class="icon" aria-hidden="true"><use href="#icon-left"/></svg></button>
+            <div class="case-dots" aria-label="Выбор кейса">
+              <button type="button" data-case-index="0" aria-label="Кейс Gold-Home" aria-controls="case-gold" aria-current="true"></button>
+              <button type="button" data-case-index="1" aria-label="Кейс Relocation Service" aria-controls="case-relocation"></button>
+              <button type="button" data-case-index="2" aria-label="Кейс IR Group" aria-controls="case-ir"></button>
+            </div>
+            <button class="icon-button" type="button" data-case-step="1" aria-label="Следующий кейс" aria-controls="case-deck"><svg class="icon" aria-hidden="true"><use href="#icon-right"/></svg></button>
+          </div>
+          <p class="sr-only" id="case-announcement" aria-live="polite"></p>
+        </div>
+        <div class="case-cta"><p>Есть похожая задача? Обсудим, с чего начать подбор.</p><a class="button button-outline" href="#brief" data-contact-open>Обсудить задачу</a></div>
+      </div>
+    </section>
+
+    <section class="container section" id="clients" aria-labelledby="clients-title">
+      <div class="section-head">
+        <h2 id="clients-title">Нам доверяют</h2>
+      </div>
+      <p id="logo-hint" class="sr-only">Листайте свайпом или клавишами со стрелками. Касание ленты или пробел ставят автопрокрутку на паузу и возобновляют её.</p>
+      <ul id="logo-rail" class="logo-rail" tabindex="0" aria-label="Логотипы клиентов HROP" aria-describedby="logo-hint">
+        <li><img src="assets/media/zagatovkin.webp" width="310" height="82" alt="Завод Загатовкин" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/montazhelektro.webp" width="92" height="92" alt="МонтажЭлектро" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/inerta.webp" width="310" height="33" alt="ИНЭРТА" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/lunamooncosmo.webp" width="310" height="79" alt="LUNAMOONCOSMO" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/relocate-group.webp" width="310" height="81" alt="Relocate Group" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/union-dental.webp" width="310" height="51" alt="Union Dental" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/1pa.webp" width="291" height="92" alt="1ПА" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/avtogrupp.webp" width="155" height="57" alt="Автогрупп" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/vita.webp" width="61" height="64" alt="Аптеки Вита" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/zakrassam.webp" width="182" height="52" alt="ЗакрасьСам!" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/provista.webp" width="156" height="48" alt="ProVista" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/evrobiznes.webp" width="310" height="56" alt="Евробизнес" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/ucta.webp" width="61" height="52" alt="UCTA.RU" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/credit-adviser.webp" width="156" height="34" alt="Кредитный советник" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/viaplast.webp" width="207" height="84" alt="VIAPLAST" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/ir-group.webp" width="46" height="62" alt="IR Group" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/codereview.webp" width="207" height="81" alt="Codereview" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/a-colors.webp" width="207" height="85" alt="A-Colors" loading="lazy" decoding="async"></li>
+        <li><img src="assets/media/sunlight.webp" width="310" height="30" alt="SUNLIGHT" loading="lazy" decoding="async"></li>
+      </ul>
+    </section>
+
+    <section class="container section method" id="method" aria-labelledby="method-title">
+      <div class="section-head"><h2 id="method-title">Мы видим глубже, чем вакансия</h2><p>Соединяем бизнес-аналитику с оценкой кандидатов.</p></div>
+      <div class="method-intro">
+        <div><h3>Нанимаете сотрудников, а они не приживаются?</h3><p>Часто проблема не в количестве кандидатов, а в том, как устроена работа. Ошибка в найме стоит денег и отнимает время руководителя.</p></div>
+        <ul><li>Не определены зоны ответственности.</li><li>Собственник перегружен операционной работой.</li><li>Система мотивации не работает на результат.</li><li>Повторяются ошибки предыдущих наймов.</li></ul>
+      </div>
+      <p class="method-description">Начинаем не с публикации вакансии, а с диагностики. Смотрим, как устроен бизнес и какую задачу должен решить новый сотрудник.</p>
+      <ol class="steps">
+        <li><span aria-hidden="true">01</span><h3>Собственник</h3><p>Уточняем цели, ожидания и подход к управлению.</p></li>
+        <li><span aria-hidden="true">02</span><h3>Бизнес</h3><p>Изучаем структуру, процессы и экономику роли.</p></li>
+        <li><span aria-hidden="true">03</span><h3>Диагностика</h3><p>Выясняем причины текучести и неудачных наймов.</p></li>
+        <li><span aria-hidden="true">04</span><h3>Человек</h3><p>Оцениваем компетенции (STAR, DISC) и мотивацию кандидата.</p></li>
+        <li><span aria-hidden="true">05</span><h3>Результат</h3><p>Сопровождаем выход и составляем план адаптации на 30, 60 и 90 дней.</p></li>
+      </ol>
+    </section>
+
+    <section class="container section" id="about" aria-labelledby="about-title">
+      <div class="section-head"><h2 id="about-title">Об агентстве</h2></div>
+      <div class="about-grid">
+        <div class="about-profile"><div><p><strong>8+</strong> лет в HR</p><h3>Ольга Павлова</h3><p>Руководитель, HR-эксперт</p></div><img src="assets/media/olga-pavlova.webp" width="900" height="1145" alt="" loading="lazy" decoding="async"></div>
+        <div class="guarantee">
+          <h3>Гарантии и условия</h3>
+          <ul><li>Бесплатная замена кандидата по договору: от 30 до 90 дней.</li><li>План адаптации на 30, 60 и 90 дней.</li><li>Онлайн-отчётность и доступ к базе кандидатов.</li><li>Работаем по договору, оплата по счёту.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <h2 id="contacts-title">Бесплатная консультация</h2>
+          <p>Расскажите, кого ищете. На консультации:</p>
+          <ul><li>Уточним задачи и требования к кандидату.</li><li>Сверим ожидания с рынком труда.</li><li>Предложим стратегию подбора под вашу вакансию.</li></ul>
+        </div>
+        <div class="contact-card">
+          <div><h3>Ольга Павлова</h3><p>Руководитель, HR-эксперт</p><a class="contact-phone" href="tel:+79683834622">+7 (968) 383-46-22</a><a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a><p class="telegram-handle">@olga_p_hr</p></div>
+          <a class="qr-link" href="https://t.me/HROP_Recruiting"><img src="assets/media/telegram-qr.svg" width="148" height="148" alt="" loading="lazy" decoding="async">Канал в Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="#top" aria-label="HROP Recruiting, на главную">HROP<span>RECRUITING</span></a>
+      <p><strong>ИП Павлова Ольга Олеговна</strong><br>ИНН: 212100847639</p>
+      <a class="to-top" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-close"><button class="icon-button" type="submit" aria-label="Закрыть окно" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></form>
+    <h2 id="dialog-title">Обсудить подбор</h2>
+    <p>Расскажите Ольге, кого ищете. Консультация бесплатная.</p>
+    <div class="dialog-actions"><a class="button button-primary" href="https://t.me/olga_p_hr">Написать в Telegram</a><a class="button button-outline" href="#brief" data-dialog-brief>Заполнить детали подбора</a></div>
+    <a class="contact-phone" href="tel:+79683834622">+7 (968) 383-46-22</a>
+  </dialog>
+</body>
+</html>
